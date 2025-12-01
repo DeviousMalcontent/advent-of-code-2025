@@ -1,0 +1,48 @@
+{
+  "buildCommand" : {
+    "command" : "prepareForIndexing",
+    "enableIndexBuildArena" : true,
+    "targets" : null
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "1833b4a1528c28ca05c68f6c06ac62b13d61ff32cbaeb3c0a6c6004ac4012f95"
+    }
+  ],
+  "containerPath" : "/Users/mark/Documents/GitHub/advent-of-code-2025/day01/day01.xcodeproj",
+  "continueBuildingAfterErrors" : true,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "indexbuild",
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/mark/Documents/GitHub/advent-of-code-2025/day01/bin/day01/Index.noindex/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/mark/Documents/GitHub/advent-of-code-2025/day01/bin/day01/Index.noindex/Build/Products",
+      "derivedDataPath" : "/Users/mark/Documents/GitHub/advent-of-code-2025/day01/bin",
+      "indexDataStoreFolderPath" : "/Users/mark/Documents/GitHub/advent-of-code-2025/day01/bin/day01/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/mark/Documents/GitHub/advent-of-code-2025/day01/bin/day01/Index.noindex/PrecompiledHeaders",
+      "indexRegularBuildIntermediatesPath" : "/Users/mark/Documents/GitHub/advent-of-code-2025/day01/bin/day01/Build/Intermediates.noindex",
+      "indexRegularBuildProductsPath" : "/Users/mark/Documents/GitHub/advent-of-code-2025/day01/bin/day01/Build/Products",
+      "pchPath" : "/Users/mark/Documents/GitHub/advent-of-code-2025/day01/bin/day01/Index.noindex/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "NO",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "qos" : "utility",
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

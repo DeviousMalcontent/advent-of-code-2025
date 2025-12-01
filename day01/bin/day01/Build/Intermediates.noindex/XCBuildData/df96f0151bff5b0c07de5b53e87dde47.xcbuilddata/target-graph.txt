@@ -1,0 +1,2 @@
+Target dependency graph (1 target)
+Target 'day01' in project 'day01' (no dependencies)
